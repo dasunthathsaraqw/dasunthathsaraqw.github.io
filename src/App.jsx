@@ -1,28 +1,41 @@
-import React from 'react';
-import Header from './Components/Header';
-import About from './Components/About';
-import Projects from './Components/Projects';
-import Skills from './Components/Skills';
-import Contact from './Components/Contact';
-import Footer from './Components/Footer';
-import Services from './Components/service ';
-import './App.css';
+import Navbar from './sections/Navbar';
+import Hero from './sections/Hero';
+import About from './sections/About';
+import Experience from './sections/Experience';
+import Expertise from './sections/Expertise';
+import Integrations from './sections/Integrations';
+import AI from './sections/AI';
+import Operations from './sections/Operations';
+import Projects from './sections/Projects';
+import Leadership from './sections/Leadership';
+import Certifications from './sections/Certifications';
+import Contact from './sections/Contact';
+import Footer from './sections/Footer';
 
-const App = () => {
+export default function App() {
   return (
-    <div className="App">
-      <Header />
-      <main>
+    <>
+      <a
+        href="#main"
+        className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-lg focus:bg-accent focus:px-4 focus:py-2 focus:text-ink-950"
+      >
+        Skip to content
+      </a>
+      <Navbar />
+      <main id="main">
+        <Hero />
         <About />
+        <Experience />
+        <Expertise />
+        <Integrations />
+        <AI />
+        <Operations />
         <Projects />
-        <Skills />
-        <Services />
+        <Leadership />
+        <Certifications />
         <Contact />
-        
       </main>
       <Footer />
-    </div>
+    </>
   );
-};
-
-export default App;
+}

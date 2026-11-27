@@ -1,12 +1,23 @@
-# React + Vite
+# Dasun Thathsara Hemachandra — Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Personal portfolio built with React 19, Vite and Tailwind CSS 4. Live at https://dasunthathsaraqw.github.io/
 
-Currently, two official plugins are available:
+## Editing content
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+All text (experience, skills, integrations, projects, certifications, contact) lives in
+[`src/data/content.js`](src/data/content.js). Components in `src/sections/` only render it,
+so most updates are a change to that one file.
 
-## Expanding the ESLint configuration
+- Résumé PDF: `public/Dasun-Thathsara-Hemachandra-Resume.pdf`
+- Portrait: `src/assets/portrait.jpg`
+- Contact form: opens a pre-filled Gmail compose window (desktop) or the default mail app (mobile) — no third-party service
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Commands
+
+```bash
+npm install
+npm run dev      # local dev server
+npm run build    # production build to dist/
+npm run lint
+npm run deploy   # build first, then publish dist/ to GitHub Pages (gh-pages branch)
+```
